@@ -1,0 +1,23 @@
+# Secrets and local config (.env.example is safe to share)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ADK local data: saved chat sessions
+.adk/
+*.db
+
+# Local pip freeze output; requirements.txt is the shared list
+req.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

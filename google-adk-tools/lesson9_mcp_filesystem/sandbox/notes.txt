@@ -1,0 +1,5 @@
+ADK learning notes
+- Lesson 1: a tool is a Python function
+- Lesson 3: tool_context.state remembers things
+- Lesson 8: async tools run in parallel
+TODO: learn MCP
